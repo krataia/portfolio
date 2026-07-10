@@ -1,0 +1,82 @@
+[
+  {
+    "name": "elysia-line",
+    "description": "Official LINE Messaging API webhook plugin for Elysia — clean, typed, zero-config",
+    "version": "1.0.3",
+    "published": "8 months ago",
+    "url": "https://www.npmjs.com/package/elysia-line",
+    "category": "plugin",
+    "tech": ["TypeScript", "Elysia", "LINE Messaging API"],
+    "featured": true
+  },
+  {
+    "name": "elysia-logger",
+    "description": "A simple logger for ElysiaJS",
+    "version": "0.5.2",
+    "published": "7 months ago",
+    "url": "https://www.npmjs.com/package/elysia-logger",
+    "category": "plugin",
+    "tech": ["TypeScript", "Elysia", "Logger"],
+    "featured": true
+  },
+  {
+    "name": "@easyhook/core",
+    "description": "Core library for EasyHook - a flexible webhook management system",
+    "version": "1.4.1",
+    "published": "6 months ago",
+    "url": "https://www.npmjs.com/package/@easyhook/core",
+    "category": "library",
+    "tech": ["TypeScript", "Webhooks"],
+    "featured": true
+  },
+  {
+    "name": "@easyhook/adapter-elysia",
+    "description": "Elysia adapter for EasyHook webhook system",
+    "version": "1.4.1",
+    "published": "6 months ago",
+    "url": "https://www.npmjs.com/package/@easyhook/adapter-elysia",
+    "category": "adapter",
+    "tech": ["TypeScript", "Elysia", "Webhooks"],
+    "featured": false
+  },
+  {
+    "name": "@easyhook/adapter-hono",
+    "description": "Hono adapter for EasyHook webhook system",
+    "version": "1.4.1",
+    "published": "6 months ago",
+    "url": "https://www.npmjs.com/package/@easyhook/adapter-hono",
+    "category": "adapter",
+    "tech": ["TypeScript", "Hono", "Webhooks"],
+    "featured": false
+  },
+  {
+    "name": "lyney",
+    "description": "Tiny Promise helpers for small TypeScript projects — no try/catch loops, just clean results. Small, sweet, and dependable for tiny codebases",
+    "version": "2.0.2",
+    "published": "6 months ago",
+    "url": "https://www.npmjs.com/package/lyney",
+    "category": "utility",
+    "tech": ["TypeScript", "Promise", "Utility"],
+    "featured": true
+  },
+  {
+    "name": "bindman",
+    "description": "DNS Record Converter - Convert between AWS SES, Cloudflare, Route53, and generic CSV formats",
+    "version": "1.0.2",
+    "published": "5 months ago",
+    "url": "https://www.npmjs.com/package/bindman",
+    "category": "cli",
+    "tech": ["TypeScript", "DNS", "AWS", "Cloudflare"],
+    "featured": true
+  },
+  {
+    "name": "noclaw",
+    "description": "Interactive CLI tool for detecting and removing Claw agents (OpenClaw, IronClaw, NanoClaw, PicoClaw, and legacy variants)",
+    "version": "1.0.0",
+    "published": "5 months ago",
+    "url": "https://www.npmjs.com/package/noclaw",
+    "category": "cli",
+    "tech": ["TypeScript", "CLI", "Security"],
+    "featured": true
+  }
+]
